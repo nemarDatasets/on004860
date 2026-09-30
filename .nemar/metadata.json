@@ -2,6 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Investigating the cognitive conflict triggered by moral judgment of accidental harm : an event-related potentials study",
+  "description": "EEG recordings from 31 participants performing a third-party moral judgment task embedded in a semantic congruency (N400) paradigm. Participants heard scenarios describing intentional or accidental harm and judged whether a final target word was congruent with the scenario. Agent intention and semantic congruency were manipulated orthogonally to examine the cognitive conflict triggered by moral judgment of accidental harm.",
+  "methods_description": "Participants listened to moral scenarios with intentional or accidental harm, then saw a final target word and indicated by button press whether it was congruent with the scenario (congruent half of the time). Intention and congruency were manipulated orthogonally, giving 4 within-subject conditions. For 20% of scenarios, a moral judgment question followed, and participants rated the punishment the agent deserved using a joystick.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -11,6 +13,31 @@
     "Pierre-Vincent Paubel": {},
     "Bastien Tremoliere": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "event-related potentials"
+    },
+    {
+      "term": "N400"
+    },
+    {
+      "term": "moral judgment"
+    },
+    {
+      "term": "accidental harm"
+    },
+    {
+      "term": "semantic congruency"
+    },
+    {
+      "term": "Judgment",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D007600"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.18112/openneuro.ds004860.v1.0.0",
@@ -23,17 +50,17 @@
       "relation_type": "IsDescribedBy"
     },
     {
-      "identifier": "https://nemar.org/dataexplorer/detail?dataset_id=on004860",
+      "identifier": "https://nemar.org/dataset/on004860",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
     }
   ],
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
-    "4.1 GB (32 files)"
+    "3.79 GB (32 files)"
   ],
   "formats": [
     ".bdf",
@@ -41,31 +68,6 @@
     ".md",
     ".tsv",
     ".yml"
-  ],
-  "description": "This event-related potentials (ERP) study investigates cognitive conflict during moral judgment of accidental harm using EEG recordings from 31 participants. Participants performed a combined semantic and moral judgment task in which they evaluated scenarios involving intentional or accidental harm transgressions and judged the semantic congruency of target words. The orthogonal manipulation of agent intention and semantic congruency across four conditions, combined with punishment ratings for a subset of trials, enables examination of how moral and semantic processing interact in the brain.",
-  "methods_description": "EEG data were collected from 31 participants during a third-party moral judgment task integrated with a semantic judgment task (N400 paradigm). Participants listened to moral scenarios featuring intentional or accidental harm and judged whether visually presented target words were congruent with the scenario. The agent's intention and semantic congruency were manipulated orthogonally to create four within-subject conditions. For 20% of trials, participants provided punishment ratings using a joystick.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "event-related potentials"
-    },
-    {
-      "term": "moral judgment"
-    },
-    {
-      "term": "cognitive conflict"
-    },
-    {
-      "term": "N400"
-    },
-    {
-      "term": "semantic processing"
-    },
-    {
-      "term": "intention attribution"
-    }
   ],
   "source_hash": "82a1845c1c992ead1a39eefa0f6277e7e0d59f90c30327c33d87c5a47386bf24"
 }
